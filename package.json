@@ -1,1 +1,12 @@
-a
+{
+  "name": "cf-trace-bot",
+  "version": "1.0.0",
+  "main": "bot-hunter.js",
+  "scripts": {
+    "start": "node bot-hunter.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "telegraf": "^4.16.3"
+  }
+}
